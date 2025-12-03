@@ -96,10 +96,3 @@ Contributions are welcome! If you'd like to add new examples, improve existing o
 4. Test the changes by opening the affected HTML files in a browser.
 5. Submit a pull request with a description of your changes.
 
-## License
-
-This project is open-source and available under the [MIT License](https://opensource.org/licenses/MIT). Feel free to use, modify, and distribute the code as needed.
-
-## Contact
-
-If you have questions or suggestions, please open an issue in this repository or contact the maintainers.
